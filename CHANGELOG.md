@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.13.1](https://github.com/absinthe-graphql/absinthe/compare/v1.13.0...v1.13.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* accept list values for open ended scalars ([#1482](https://github.com/absinthe-graphql/absinthe/issues/1482)) ([24399ca](https://github.com/absinthe-graphql/absinthe/commit/24399cadec807208939b44b4be2b1e2e98a16957))
+* render default values of macro-defined schemas in SDL ([#1474](https://github.com/absinthe-graphql/absinthe/issues/1474)) ([1420ffd](https://github.com/absinthe-graphql/absinthe/commit/1420ffdb3a3427c8341eac3a1e0e4eb7050ecda1))
+* stop infinite loop validating SDL interface field types ([#1484](https://github.com/absinthe-graphql/absinthe/issues/1484)) ([e8ce155](https://github.com/absinthe-graphql/absinthe/commit/e8ce155bc2c2b748da1715f8c561b478dd7201a6))
+* validate enum default values for enums defined with the values shorthand ([#1473](https://github.com/absinthe-graphql/absinthe/issues/1473)) ([a89d23d](https://github.com/absinthe-graphql/absinthe/commit/a89d23d3e31bbe171a60cd810588d59bb210fa35))
+
 ## [1.13.0](https://github.com/absinthe-graphql/absinthe/compare/v1.12.0...v1.13.0) (2026-12-03)
 
 
